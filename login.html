@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="controller/css/styles.css">   
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-side">
+            <img src="controller/img/logo.png" alt="Logo" class="logo">
+            <form action="controller/inicio.php" class="login-form" id="login-form" name="login-form" action="#" method="POST">
+                <h1> Log In</h1>
+                <label for="username">Username</label>
+                <input type="text" placeholder="Username" id="username" name="username" required>
+                <label for="password">Password</label>
+                <input type="password" placeholder="Password" id="password" name="password" required>
+                <button type="submit" class="btn-register" name="inicio">Log in</button>
+            </form>
+            <div class="account-options">
+                <a href="recuperar_contra.php" class="text-login"><p>¿Olvido su Contraseña?</p></a>
+                <a href="registerview.php" class="text-login"><p>¿No tiene cuenta?</p></a>
+            </div>
+        </div>
+        <div class="login-img">
+            <img src="controller/img/login-img.jpg" alt="Login Image">
+        </div>
+</body>
+</html>

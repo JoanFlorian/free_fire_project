@@ -1,0 +1,13 @@
+Array
+(
+    [doc] => 1070591132
+    [first_name] => Joan
+    [others_names] => Sebastian
+    [first_last_name] => Florian
+    [others_last_names] => Salazar
+    [nickname] => elbrandom19
+    [email] => florezk546@gmail.com
+    [password] => sebas0299
+    [confirm_password] => sebas0299
+    [id_rol] => 1
+)
